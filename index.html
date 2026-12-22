@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f6f2">
+  <meta name="description" content="林沂霏的個人介紹頁：喜歡看動漫，也擅長照顧小狗。">
+  <title>林沂霏｜個人介紹</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f6f2;
+      --paper: #fffefa;
+      --ink: #292a28;
+      --muted: #777a73;
+      --line: #e8e6df;
+      --accent: #8a987d;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+      line-height: 1.7;
+    }
+    .wrap { width: min(880px, calc(100% - 40px)); margin: 0 auto; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 25px 0; }
+    .brand { font-size: 14px; font-weight: 650; letter-spacing: .12em; }
+    nav a { color: var(--muted); text-decoration: none; font-size: 13px; margin-left: 22px; }
+    nav a:hover { color: var(--ink); }
+    main { padding: 72px 0 88px; }
+    .eyebrow { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: .2em; }
+    h1 { margin: 13px 0 14px; font-size: clamp(42px, 8vw, 68px); line-height: 1.15; letter-spacing: .04em; }
+    .intro { max-width: 520px; color: var(--muted); font-size: 16px; }
+    .rule { width: 46px; height: 2px; background: var(--accent); margin: 38px 0; }
+    .cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 44px; }
+    .card { padding: 25px; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; }
+    .card .num { color: var(--accent); font-size: 12px; letter-spacing: .12em; }
+    .card h2 { margin: 10px 0 6px; font-size: 19px; }
+    .card p { margin: 0; color: var(--muted); font-size: 14px; }
+    .note { margin-top: 54px; padding: 24px 0 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+    footer { border-top: 1px solid var(--line); padding: 22px 0 30px; color: var(--muted); font-size: 12px; }
+    @media (max-width: 560px) {
+      header { align-items: flex-start; gap: 12px; }
+      nav a { margin-left: 12px; }
+      main { padding: 52px 0 64px; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">MY PROFILE</div>
+      <nav aria-label="頁面導覽">
+        <a href="#about">關於我</a>
+        <a href="#interests">我的日常</a>
+      </nav>
+    </header>
+
+    <main id="about">
+      <div class="eyebrow">HELLO, NICE TO MEET YOU</div>
+      <h1>我是林沂霏。</h1>
+      <p class="intro">歡迎來到我的小小個人頁面。這裡分享我的興趣與擅長的事，簡單認識一下我吧！</p>
+      <div class="rule"></div>
+
+      <section id="interests" aria-label="興趣與專長">
+        <div class="eyebrow">A LITTLE ABOUT ME</div>
+        <div class="cards">
+          <article class="card">
+            <div class="num">01 / INTEREST</div>
+            <h2>看動漫</h2>
+            <p>喜歡透過動漫進入不同的故事世界，享受角色和劇情帶來的樂趣。</p>
+          </article>
+          <article class="card">
+            <div class="num">02 / SKILL</div>
+            <h2>照顧小狗</h2>
+            <p>擅長照顧小狗，陪伴牠們、留意牠們的需要，讓牠們安心又開心。</p>
+          </article>
+        </div>
+      </section>
+
+      <p class="note">保持好奇，喜歡自己的步調。這就是我的日常。</p>
+    </main>
+
+    <footer>© 2026 林沂霏 · 個人介紹頁</footer>
+  </div>
+</body>
+</html>
